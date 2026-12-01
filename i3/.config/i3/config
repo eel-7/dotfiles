@@ -28,12 +28,17 @@ font pango:FiraMono Nerd Font 8
 # https://wiki.archlinux.org/index.php/XDG_Autostart
 exec --no-startup-id dex --autostart --environment i3
 
+# Keyboard layouts
+exec_always --no-startup-id "setxkbmap -layout gb,de -option grp:alt_space_toggle"
+# exec "setxkbmap -layout gb,de"
+# exec "setxkbmap -option 'grp:alt_shift_toggle'"
+
 # The combination of xss-lock, nm-applet and pactl is a popular choice, so
 # they are included here as an example. Modify as you see fit.
 
 # xss-lock grabs a logind suspend inhibit lock and will use i3lock to lock the
 # screen before suspend. Use loginctl lock-session to lock your screen.
-exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
+# exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
 # bindsym Control+Mod1+l exec "i3lock -c 6693BF"
 # bindsym Control+Mod1+l exec "i3lock --image=/home/elija/Pictures/pentax-k1000/FR0003P23.JPG -F --nofork"
 # bindsym Control+Mod1+l exec i3lock -i /usr/share/backgrounds/FR0006P22.JPG --nofork
