@@ -250,3 +250,6 @@ client.background       #FFFFFF
 #                                 binding_mode       #2F343A #C21313 #F9F8F5
 #                 }
 # }
+
+# zoom config
+for_window [class="zoom"] floating enable
