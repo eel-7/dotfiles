@@ -252,4 +252,4 @@ client.background       #FFFFFF
 # }
 
 # zoom config
-for_window [class="zoom"] floating enable
+# for_window [class="zoom"] floating enable
